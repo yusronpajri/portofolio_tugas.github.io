@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portofolio Saya</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  
+  <header>
+    <nav>
+      <h1 class="logo">Portofolio</h1>
+      <ul>
+        <li><a href="#about">Tentang</a></li>
+        <li><a href="#projects">Proyek</a></li>
+        <li><a href="#contact">Kontak</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <h2>Halo, saya <span class="highlight">M.Yusron Pajri</span></h2>
+    <img src="yusron.png" alt="manusia ganteng" >
+    <p>Seorang seorang mahasiswa Semester 1 Teknik Elektro.</p>
+    <button onclick="scrollToSection('projects')">Lihat Proyek</button>
+  </section>
+
+  <!-- Tentang -->
+  <section id="about" class="about">
+    <h2>Tentang Saya</h2>
+    <p>
+      Saya memiliki minat di bidang robotika, ai, dan pemrograman.
+      Berfokus pada membuat solusi digital yang bermanfaat dan menarik.
+    </p>
+  </section>
+
+  <!-- Proyek -->
+  <section id="projects" class="projects">
+    <h2>Proyek Saya</h2>
+    <div class="project-list">
+      <div class="project-card">
+        <h3>Website Toko Online</h3>
+        <p>Platform e-commerce dengan sistem keranjang belanja.</p>
+      </div>
+      <div class="project-card">
+        <h3>bak sampah pintar</h3>
+        <p>project iot untuk membantu penggunaan bak sampah</p>
+      </div>
+      <div class="project-card">
+        <h3>jam digital</h3>
+        <p>projek berbasis arduino nano dan rtc ds 3231 seri sn .</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Kontak -->
+  <section id="contact" class="contact">
+    <h2>Kontak</h2>
+    <form id="contactForm">
+      <input type="text" placeholder="Nama" required>
+      <input type="email" placeholder="Email" required>
+      <textarea placeholder="Pesan" required></textarea>
+      <button type="submit">Kirim</button>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© yon Portofolio M.Yusron Pajri. Dibuat dengan ❤️</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
